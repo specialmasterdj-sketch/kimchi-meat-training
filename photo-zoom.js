@@ -21,6 +21,7 @@
       var plu = tr.querySelector('.plu-cell'), no = plu ? plu.textContent.trim() : '';
       return (tr.cells[2] ? tr.cells[2].textContent.trim() : '') + (/\d/.test(no) ? '  ·  PLU ' + no : '');
     }
+    if (img.closest('.cut-photo')) return img.alt;
     var en = img.parentElement.querySelector('.spec-names .en');
     return en ? en.textContent.trim() : '';
   }
@@ -40,7 +41,7 @@
     if (e.key === 'Tab') { e.preventDefault(); x.focus(); }
   });
   document.querySelectorAll('img').forEach(function (img) {
-    if (img === big || !(img.closest('td') || img.parentElement.querySelector('.spec-names'))) return;
+    if (img === big || !(img.closest('td') || img.closest('.cut-photo') || img.parentElement.querySelector('.spec-names'))) return;
     img.classList.add('pz-img'); img.tabIndex = 0; img.setAttribute('role', 'button'); img.setAttribute('aria-label', t[0] + ': ' + nameOf(img));
     img.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); open(img); });
     img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); open(img); } });

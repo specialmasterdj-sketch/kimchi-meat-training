@@ -121,6 +121,8 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
 .modal video {
   width: 100%; max-height: 60vh; background: #000; border-radius: 8px;
 }
+#yt { width: 100%; height: 70vh; border: 0; background: #000; border-radius: 8px; }
+#yt[hidden], #player[hidden] { display: none; }
 .clip-tabs {
   display: flex; gap: 4px; margin-top: 12px; flex-wrap: wrap;
 }
@@ -142,7 +144,7 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
 
 <div class="header">
   <h1>🥩 정육 트레이닝 영상 매뉴얼 — Kimchi Mart Miami</h1>
-  <div class="sub">영상 있는 부위 14개 · 촬영 필요 63개</div>
+  <div class="sub">교육 영상 54개 · 상품별 영상 36개 · 촬영 필요 41개</div>
   <div class="filters">
     <input type="text" class="search-box" id="search" placeholder="품목/한글명/PLU/태그 검색">
     <button class="filter-btn active" data-filter="all">전체</button>
@@ -160,15 +162,447 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
 </div>
 
 <main>
-  <section class="group"><h2>돼지 · 삼겹살/수육</h2><div class="grid">
-<div class="card" data-chapter="2" data-idx="1" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_01_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_01_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_01_ES.mp4&quot;}}]" onclick="openPlayer(this)">
+  <section class="group"><h2>🎬 손질 교육 · 돼지 (15)</h2><div class="grid">
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;RNL2IWRhJ44&quot;, &quot;t&quot;: &quot;삼겹살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/RNL2IWRhJ44/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">삼겹살</div>
+    <div class="name-en">Five-Layer Pork Belly (Ogyeopsal / Samgyeop)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;NCuc3MkBpnQ&quot;, &quot;t&quot;: &quot;목살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/NCuc3MkBpnQ/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">목살</div>
+    <div class="name-en">Pork Shoulder Butt (Moksal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;8Hlq5aPlDZc&quot;, &quot;t&quot;: &quot;목덜미살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/8Hlq5aPlDZc/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">목덜미살</div>
+    <div class="name-en">Pork Neck Trim (Mokdeolmisal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;ZkE5qh8tvLE&quot;, &quot;t&quot;: &quot;뽈살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/ZkE5qh8tvLE/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">뽈살</div>
+    <div class="name-en">Pork Cheek (Ppolsal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;TN0q8q7NX7c&quot;, &quot;t&quot;: &quot;삼각살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/TN0q8q7NX7c/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">삼각살</div>
+    <div class="name-en">Pork Belly Triangle (Samgaksal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;nzLIrSzb198&quot;, &quot;t&quot;: &quot;수제칼집왕구이 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/nzLIrSzb198/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">수제칼집왕구이 손질법</div>
+    <div class="name-en">Handmade Scored Royal Grill (Suje Kaljip Wanggui)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;Rp3VBQoKkJA&quot;, &quot;t&quot;: &quot;항정살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/Rp3VBQoKkJA/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">항정살</div>
+    <div class="name-en">Pork Jowl (Hangjeongsal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;1ZGtoBFoeds&quot;, &quot;t&quot;: &quot;앞다리살(고추장불고기,간장불고기)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/1ZGtoBFoeds/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">앞다리살(고추장불고기,간장불고기)</div>
+    <div class="name-en">Pork Shoulder (Apdarisal) — Gochujang &amp; Soy Bulgogi</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;UV0MYZ2Nh9E&quot;, &quot;t&quot;: &quot;등갈비&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/UV0MYZ2Nh9E/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">등갈비</div>
+    <div class="name-en">Pork Back Ribs (Deunggalbi)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;O2ehR2PaBfc&quot;, &quot;t&quot;: &quot;돼지고기 안심&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/O2ehR2PaBfc/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">돼지고기 안심</div>
+    <div class="name-en">Pork Tenderloin (Ansim)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;AgOhpiQ7gcU&quot;, &quot;t&quot;: &quot;돼지고기 등심&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/AgOhpiQ7gcU/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">돼지고기 등심</div>
+    <div class="name-en">Pork Loin (Deungsim)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;vxB-pTSzaFI&quot;, &quot;t&quot;: &quot;사르르삼겹살(대패삼겹살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/vxB-pTSzaFI/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">사르르삼겹살(대패삼겹살)</div>
+    <div class="name-en">Sareureu Samgyeopsal (Shaved Pork Belly)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;HgIaspAwaU8&quot;, &quot;t&quot;: &quot;사르르목살(대패목살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/HgIaspAwaU8/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">사르르목살(대패목살)</div>
+    <div class="name-en">Sareureu Samgyeopsal (Shaved Pork Belly)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;TxE3WeOZXs0&quot;, &quot;t&quot;: &quot;옛날삼겹살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/TxE3WeOZXs0/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">옛날삼겹살 손질법</div>
+    <div class="name-en">Old-Style Samgyeopsal (Yetnal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;CduGGVylYJ8&quot;, &quot;t&quot;: &quot;옛날목살 진열법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/CduGGVylYJ8/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">옛날목살 진열법</div>
+    <div class="name-en">Old-Style Samgyeopsal (Yetnal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div></div></section><section class="group"><h2>🎬 손질 교육 · 소 (32)</h2><div class="grid">
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;agKi4m7x5xQ&quot;, &quot;t&quot;: &quot;살치등심&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/agKi4m7x5xQ/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">살치등심</div>
+    <div class="name-en">Upper Loin / Chuck Roll (Wit-Deungsim / Salchi-Deungsim)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;ZwVv3YTZfK0&quot;, &quot;t&quot;: &quot;새우등심(아랫등심)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/ZwVv3YTZfK0/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">새우등심(아랫등심)</div>
+    <div class="name-en">Lower Loin / Ribeye (Saeu-Deungsim)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;-n-5lQY8O4Q&quot;, &quot;t&quot;: &quot;립아이스테이크(+알등심스테이크) 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/-n-5lQY8O4Q/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">립아이스테이크(+알등심스테이크) 손질법</div>
+    <div class="name-en">Lower Loin / Lip-Eye Ribeye</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;-FsAPERfgfM&quot;, &quot;t&quot;: &quot;채끝 A급 손질&amp;진열법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/-FsAPERfgfM/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">채끝 A급 손질&amp;진열법</div>
+    <div class="name-en">Striploin (Chaekkeut)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;jMXOt_EkXJc&quot;, &quot;t&quot;: &quot;채끝B급&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/jMXOt_EkXJc/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">채끝B급</div>
+    <div class="name-en">Striploin (Chaekkeut)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;zdPX6ViGhOE&quot;, &quot;t&quot;: &quot;안심&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/zdPX6ViGhOE/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">안심</div>
+    <div class="name-en">Beef Tenderloin (Ansim)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;nOLTB7sIfaQ&quot;, &quot;t&quot;: &quot;부채살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/nOLTB7sIfaQ/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">부채살 손질법</div>
+    <div class="name-en">Top Blade / Flat Iron (Buchaesal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;sTvXjPQ7mz8&quot;, &quot;t&quot;: &quot;갈비살(늑간살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/sTvXjPQ7mz8/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">갈비살(늑간살)</div>
+    <div class="name-en">Intercostal / Rib Finger (Neukgansal / Galbisal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;CwxYgz1XUAQ&quot;, &quot;t&quot;: &quot;한우갈비 A급 &amp; B급&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/CwxYgz1XUAQ/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">한우갈비 A급 &amp; B급</div>
+    <div class="name-en">Korean Beef Short Ribs — Braised (Hanwoo Galbi Jjim)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;76rAqbfqAUA&quot;, &quot;t&quot;: &quot;LA갈비&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/76rAqbfqAUA/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">LA갈비</div>
+    <div class="name-en">LA-Style Short Ribs (LA Galbi)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;-LpjcD2-zuk&quot;, &quot;t&quot;: &quot;LA 갈비 포장법 교육영상&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/-LpjcD2-zuk/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">LA 갈비 포장법 교육영상</div>
+    <div class="name-en">LA Galbi Gift Set Display</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;gJHKnPVtD8U&quot;, &quot;t&quot;: &quot;치마살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/gJHKnPVtD8U/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">치마살</div>
+    <div class="name-en">Outside Skirt Steak (Chimasal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;2v-xAnMh5k8&quot;, &quot;t&quot;: &quot;제비추리&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/2v-xAnMh5k8/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">제비추리</div>
+    <div class="name-en">Hanging Tender (Jebichuri)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;EPJ5b5ha65o&quot;, &quot;t&quot;: &quot;토시살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/EPJ5b5ha65o/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">토시살 손질법</div>
+    <div class="name-en">Hanger Steak (Tosisal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;K1iRhapU3hs&quot;, &quot;t&quot;: &quot;토시살 진열법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/K1iRhapU3hs/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">토시살 진열법</div>
+    <div class="name-en">Hanger Steak (Tosisal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;FTqxRaGl1_Q&quot;, &quot;t&quot;: &quot;안창살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/FTqxRaGl1_Q/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">안창살 손질법</div>
+    <div class="name-en">Inside Skirt Steak (Anchangsal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;QAh3rTgOd9I&quot;, &quot;t&quot;: &quot;치마뱃살(앞치마살) 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/QAh3rTgOd9I/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">치마뱃살(앞치마살) 손질법</div>
+    <div class="name-en">Flap Meat / Brisket Skirt (Apchimasal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;D-jOr1N8FuU&quot;, &quot;t&quot;: &quot;업진안살(업진갈비살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/D-jOr1N8FuU/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">업진안살(업진갈비살)</div>
+    <div class="name-en">Boneless Short Rib (Eopjinansal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;cVNZPenQngA&quot;, &quot;t&quot;: &quot;양지&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/cVNZPenQngA/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">양지</div>
+    <div class="name-en">Brisket (Yangji / Chadol-Yangji)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;R0D9LTEQNIc&quot;, &quot;t&quot;: &quot;아롱사태(아롱꼬들살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/R0D9LTEQNIc/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">아롱사태(아롱꼬들살)</div>
+    <div class="name-en">Beef Shank (Arongsatae / Arong-kkodeulsal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;DwuBp7lMAgg&quot;, &quot;t&quot;: &quot;보섭살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/DwuBp7lMAgg/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">보섭살</div>
+    <div class="name-en">Bottom Sirloin / Tri-Tip Area (Boseopsal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;I85i7NRdgiI&quot;, &quot;t&quot;: &quot;황금꽃살(삼각살) 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/I85i7NRdgiI/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">황금꽃살(삼각살) 손질법</div>
+    <div class="name-en">Tri-Tip / Golden Blossom (Hwanggeum-kkotsal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;Y8Ea6YEso1Y&quot;, &quot;t&quot;: &quot;설깃머리(연각살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/Y8Ea6YEso1Y/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">설깃머리(연각살)</div>
+    <div class="name-en">Round Cap / Tender Round (Yeongaksal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;Pr54fQsP4_8&quot;, &quot;t&quot;: &quot;비단살(설깃) 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/Pr54fQsP4_8/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">비단살(설깃) 손질법</div>
+    <div class="name-en">Silk Cut (Bidansal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;bGkNUlSxSdQ&quot;, &quot;t&quot;: &quot;눈꽃전각살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/bGkNUlSxSdQ/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">눈꽃전각살 손질법</div>
+    <div class="name-en">Chuck Tender Blossom (Nunkkot-Jeongaksal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;RKrlmtlDRnI&quot;, &quot;t&quot;: &quot;고단백로스구이 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/RKrlmtlDRnI/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">고단백로스구이 손질법</div>
+    <div class="name-en">High-Protein Roast Grill (Godanbaek-Roseu)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;nqkj9SiuiIk&quot;, &quot;t&quot;: &quot;쁘띠텐더(전각) 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/nqkj9SiuiIk/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">쁘띠텐더(전각) 손질법</div>
+    <div class="name-en">Petit Tender (Ppeutitendeo)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;X3fq1tXxYPc&quot;, &quot;t&quot;: &quot;1++한우양념불고기(서비스용+판매용) 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/X3fq1tXxYPc/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">1++한우양념불고기(서비스용+판매용) 손질법</div>
+    <div class="name-en">Marinated Bulgogi from Chuck Tender</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;uXRL_XomrXc&quot;, &quot;t&quot;: &quot;꾸리살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/uXRL_XomrXc/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">꾸리살</div>
+    <div class="name-en">Rump Heart for Tartare (Kkurisal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;IcYO4cSR8s0&quot;, &quot;t&quot;: &quot;꼬돌박이&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/IcYO4cSR8s0/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">꼬돌박이</div>
+    <div class="name-en">Beef Chuck Roll (Moksim / Kkodolbagi)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;tsXgOJWZIPw&quot;, &quot;t&quot;: &quot;차돌박이 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/tsXgOJWZIPw/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">차돌박이 손질법</div>
+    <div class="name-en">Brisket Point (Chadolbagi)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;RJJl0Y9zCxE&quot;, &quot;t&quot;: &quot;부채머리살(부채안살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/RJJl0Y9zCxE/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">부채머리살(부채안살)</div>
+    <div class="name-en">Chuck Flap / Fan Inner (Buchaeansal)</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div></div></section><section class="group"><h2>🎬 고객 응대 교육 (7)</h2><div class="grid">
+<div class="card" data-species="" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;m6cfAu6MctA&quot;, &quot;t&quot;: &quot;고객 입장시 응대(진열 상품 안내)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/m6cfAu6MctA/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">고객 입장시 응대(진열 상품 안내)</div>
+    <div class="name-en">Greeting — Browsing Customers</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;-5-TBlmM79s&quot;, &quot;t&quot;: &quot;고객 입장시 응대 방법(썰어주기 안내)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/-5-TBlmM79s/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">고객 입장시 응대 방법(썰어주기 안내)</div>
+    <div class="name-en">Greeting — Direct-Ordering Customers</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;26gF-6DSBRY&quot;, &quot;t&quot;: &quot;저울 무게 측정 상황(용기무게제거 안내)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/26gF-6DSBRY/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">저울 무게 측정 상황(용기무게제거 안내)</div>
+    <div class="name-en">Scale Measurement</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;mOVv7f7D2-o&quot;, &quot;t&quot;: &quot;결제&amp;적립 안내&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/mOVv7f7D2-o/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">결제&amp;적립 안내</div>
+    <div class="name-en">POS Payment &amp; Points</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;s7lwbbvKz_U&quot;, &quot;t&quot;: &quot;고객등록(적립) 거절 상황 응대&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/s7lwbbvKz_U/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">고객등록(적립) 거절 상황 응대</div>
+    <div class="name-en">Points Enrollment — When a Customer Declines</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;17KU2Oiep2Y&quot;, &quot;t&quot;: &quot;처음 오신 고객 서비스 안내&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/17KU2Oiep2Y/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">처음 오신 고객 서비스 안내</div>
+    <div class="name-en">New Customer Welcome</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div>
+<div class="card" data-species="" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;0d9UJN2OxkU&quot;, &quot;t&quot;: &quot;퇴장시 응대&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/0d9UJN2OxkU/hqdefault.jpg" loading="lazy" alt=""></div>
+  <div class="info">
+    <div class="name-kr">퇴장시 응대</div>
+    <div class="name-en">Customer Exit</div>
+    <div class="clip-count">영상 1개</div>
+  </div>
+</div></div></section><section class="group"><h2>돼지 · 삼겹살/수육</h2><div class="grid">
+<div class="card" data-chapter="2" data-idx="1" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_01_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_01_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_01_ES.mp4&quot;}}, {&quot;yt&quot;: &quot;RNL2IWRhJ44&quot;, &quot;t&quot;: &quot;삼겹살&quot;}]" onclick="openPlayer(this)">
   <div class="poster"><img src="clips_web/posters/20251210_165036.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#1</div>
     <div class="name-kr">PORK BELLY SAMGYUPSAL (SKIN ON)</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9207</span> · CLEAN CUT - MACHINE · 1 CM</div>
-    <div class="clip-count">영상 1개</div>
+    <div class="clip-count">영상 2개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="2" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_02_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_02_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_02_ES.mp4&quot;}}]" onclick="openPlayer(this)">
@@ -241,24 +675,24 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="9" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="9" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;vxB-pTSzaFI&quot;, &quot;t&quot;: &quot;사르르삼겹살(대패삼겹살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/vxB-pTSzaFI/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#9</div>
     <div class="name-kr">PORK BELLY SHABU - FLAT</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9922</span> · CLEAN CUT - MACHINE · 2 MM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="10" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div></div>
+<div class="card" data-chapter="2" data-idx="10" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;vxB-pTSzaFI&quot;, &quot;t&quot;: &quot;사르르삼겹살(대패삼겹살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/vxB-pTSzaFI/hqdefault.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#10</div>
     <div class="name-kr">PORK BELLY SHABU - ROLL</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9302</span> · CLEAN CUT - MACHINE · 2 MM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div></div></section><section class="group"><h2>돼지 · 목살/등심/기타</h2><div class="grid">
 <div class="card" data-chapter="" data-idx="" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;named/pork_shoulder_whole.mp4&quot;, &quot;EN&quot;: &quot;named/pork_shoulder_whole.mp4&quot;, &quot;ES&quot;: &quot;named/pork_shoulder_whole.mp4&quot;}}]" onclick="openPlayer(this)">
@@ -271,14 +705,14 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="11" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_11_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_11_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_11_ES.mp4&quot;}}]" onclick="openPlayer(this)">
+<div class="card" data-chapter="2" data-idx="11" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_11_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_11_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_11_ES.mp4&quot;}}, {&quot;yt&quot;: &quot;NCuc3MkBpnQ&quot;, &quot;t&quot;: &quot;목살&quot;}]" onclick="openPlayer(this)">
   <div class="poster"><img src="clips_web/posters/20260331_151400.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#11</div>
     <div class="name-kr">BONELESS PORK SHOULDER STEAK</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9212</span> · THICK CUT · 1.5 CM</div>
-    <div class="clip-count">영상 1개</div>
+    <div class="clip-count">영상 2개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="12" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -321,14 +755,14 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="16" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div></div>
+<div class="card" data-chapter="2" data-idx="16" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;HgIaspAwaU8&quot;, &quot;t&quot;: &quot;사르르목살(대패목살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/HgIaspAwaU8/hqdefault.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#16</div>
     <div class="name-kr">PORK SHOULDER SHABU</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9313</span> · CLEAN CUT - MACHINE · 2 MM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="17" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -341,14 +775,14 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="18" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="18" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;Rp3VBQoKkJA&quot;, &quot;t&quot;: &quot;항정살&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/Rp3VBQoKkJA/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#18</div>
     <div class="name-kr">PORK JOWL - HANGJEONG (항정살)</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9158</span> · REG · 1 CM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="19" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -371,14 +805,14 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="21" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div></div>
+<div class="card" data-chapter="2" data-idx="21" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;AgOhpiQ7gcU&quot;, &quot;t&quot;: &quot;돼지고기 등심&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/AgOhpiQ7gcU/hqdefault.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#21</div>
     <div class="name-kr">PORK LOIN BONELESS (KATSU)</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9224</span> · KATSU CUT · 1.5 CM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="22" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -401,34 +835,34 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div></div></section><section class="group"><h2>돼지 · 갈비/뼈류</h2><div class="grid">
-<div class="card" data-chapter="2" data-idx="24" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_24_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_24_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_24_ES.mp4&quot;}}]" onclick="openPlayer(this)">
+<div class="card" data-chapter="2" data-idx="24" data-species="돼지" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_24_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_24_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_24_ES.mp4&quot;}}, {&quot;yt&quot;: &quot;UV0MYZ2Nh9E&quot;, &quot;t&quot;: &quot;등갈비&quot;}]" onclick="openPlayer(this)">
   <div class="poster"><img src="clips_web/posters/20260331_160015.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#24</div>
     <div class="name-kr">PORK BABY BACK RIB CUT</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9319</span> · CLEAN CUT</div>
-    <div class="clip-count">영상 1개</div>
+    <div class="clip-count">영상 2개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="25" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_25_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_25_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_25_ES.mp4&quot;}}]" onclick="openPlayer(this)">
+<div class="card" data-chapter="2" data-idx="25" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_25_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_25_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_25_ES.mp4&quot;}}, {&quot;yt&quot;: &quot;UV0MYZ2Nh9E&quot;, &quot;t&quot;: &quot;등갈비&quot;}]" onclick="openPlayer(this)">
   <div class="poster"><img src="clips_web/posters/20260331_160015.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#25</div>
     <div class="name-kr">PORK BABY BACK RIBS - CHAIN</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9928</span> · CLEAN CUT - MACHINE · 3 CM</div>
-    <div class="clip-count">영상 1개</div>
+    <div class="clip-count">영상 2개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="26" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_26_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_26_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_26_ES.mp4&quot;}}]" onclick="openPlayer(this)">
+<div class="card" data-chapter="2" data-idx="26" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;narrated/ch2_26_KR.mp4&quot;, &quot;EN&quot;: &quot;narrated/ch2_26_EN.mp4&quot;, &quot;ES&quot;: &quot;narrated/ch2_26_ES.mp4&quot;}}, {&quot;yt&quot;: &quot;UV0MYZ2Nh9E&quot;, &quot;t&quot;: &quot;등갈비&quot;}]" onclick="openPlayer(this)">
   <div class="poster"><img src="clips_web/posters/20260331_160015.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#26</div>
     <div class="name-kr">PORK BABY BACK RIBS - WHOLE</div>
     <div class="name-en"></div>
     <div class="meta">WHOLE / SKIN OUT</div>
-    <div class="clip-count">영상 1개</div>
+    <div class="clip-count">영상 2개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="27" data-species="돼지" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -511,24 +945,24 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="34" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div></div>
+<div class="card" data-chapter="2" data-idx="34" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;ZwVv3YTZfK0&quot;, &quot;t&quot;: &quot;새우등심(아랫등심)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/ZwVv3YTZfK0/hqdefault.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#34</div>
     <div class="name-kr">BEEF RIBEYE SAEWOO</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9216</span> · SHRIMP CUT</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="35" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="35" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;-n-5lQY8O4Q&quot;, &quot;t&quot;: &quot;립아이스테이크(+알등심스테이크) 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/-n-5lQY8O4Q/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#35</div>
     <div class="name-kr">BEEF RIBEYE STEAK</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9138</span> · STEAK CUT · 1.5 CM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="36" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -541,24 +975,24 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="37" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="37" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;tsXgOJWZIPw&quot;, &quot;t&quot;: &quot;차돌박이 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/tsXgOJWZIPw/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#37</div>
     <div class="name-kr">BEEF BRISKET SHABU (FLAT)</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9162</span> · CLEAN CUT - MACHINE · 2 MM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="38" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="38" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;tsXgOJWZIPw&quot;, &quot;t&quot;: &quot;차돌박이 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/tsXgOJWZIPw/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#38</div>
     <div class="name-kr">BEEF BRISKET SHABU (ROLL)</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9163</span> · CLEAN CUT - MACHINE · 2 MM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="39" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -571,14 +1005,14 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="40" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div></div>
+<div class="card" data-chapter="2" data-idx="40" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;cVNZPenQngA&quot;, &quot;t&quot;: &quot;양지&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/cVNZPenQngA/hqdefault.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#40</div>
     <div class="name-kr">BEEF BRISKET WHOLE</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9166</span> · WHOLE</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="41" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -621,24 +1055,24 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="43" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="43" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;nOLTB7sIfaQ&quot;, &quot;t&quot;: &quot;부채살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/nOLTB7sIfaQ/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#43</div>
     <div class="name-kr">BEEF CHUCK TOP BLADE STEAK</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9153</span> · STEAK CUT · 1.5 CM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="44" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div></div>
+<div class="card" data-chapter="2" data-idx="44" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;nOLTB7sIfaQ&quot;, &quot;t&quot;: &quot;부채살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/nOLTB7sIfaQ/hqdefault.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#44</div>
     <div class="name-kr">BEEF CHUCK TOP BLADE SHABU</div>
     <div class="name-en"></div>
     <div class="meta">CLEAN CUT - MACHINE · 2 MM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="45" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -681,24 +1115,24 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="49" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="49" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;FTqxRaGl1_Q&quot;, &quot;t&quot;: &quot;안창살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/FTqxRaGl1_Q/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#49</div>
     <div class="name-kr">BEEF SKIRT STEAK</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9134</span> · STEAK CUT · 1.5 CM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="50" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div></div>
+<div class="card" data-chapter="2" data-idx="50" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;FTqxRaGl1_Q&quot;, &quot;t&quot;: &quot;안창살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/FTqxRaGl1_Q/hqdefault.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#50</div>
     <div class="name-kr">BEEF SKIRT SHABU</div>
     <div class="name-en"></div>
     <div class="meta">CLEAN CUT - MACHINE · 2 MM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div></div></section><section class="group"><h2>소 · LA갈비/탕류 뼈</h2><div class="grid">
 <div class="card" data-chapter="" data-idx="" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;named/bone_in_rib_slab.mp4&quot;, &quot;EN&quot;: &quot;named/bone_in_rib_slab.mp4&quot;, &quot;ES&quot;: &quot;named/bone_in_rib_slab.mp4&quot;}}]" onclick="openPlayer(this)">
@@ -711,14 +1145,14 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="51" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="51" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;76rAqbfqAUA&quot;, &quot;t&quot;: &quot;LA갈비&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/76rAqbfqAUA/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#51</div>
     <div class="name-kr">BEEF SHORT RIB 3-BONE (LA GALBI)</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9205</span> · CLEAN CUT - MACHINE</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="52" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -731,24 +1165,24 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="53" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge star">⭐ BEST</span></div>
+<div class="card" data-chapter="2" data-idx="53" data-species="소" data-bestseller="1" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;sTvXjPQ7mz8&quot;, &quot;t&quot;: &quot;갈비살(늑간살)&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/sTvXjPQ7mz8/hqdefault.jpg" loading="lazy" alt=""><span class="badge star">⭐ BEST</span></div>
   <div class="info">
     <div class="idx">#53</div>
     <div class="name-kr">BONELESS BEEF SHORT RIB (갈비살)</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9215</span> · 3~4 BONE MEAT · 0.5 CM</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="2" data-idx="54" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div></div>
+<div class="card" data-chapter="2" data-idx="54" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;CwxYgz1XUAQ&quot;, &quot;t&quot;: &quot;한우갈비 A급 &amp; B급&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/CwxYgz1XUAQ/hqdefault.jpg" loading="lazy" alt=""></div>
   <div class="info">
     <div class="idx">#54</div>
     <div class="name-kr">BEEF SHORT RIB FOR STEW</div>
     <div class="name-en"></div>
     <div class="meta"><span class='plu'>PLU 9149</span> · CLEAN CUT - MACHINE</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="2" data-idx="55" data-species="소" data-bestseller="0" data-premium="0" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -811,24 +1245,24 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div></div></section><section class="group premium-group"><h2>★ 프리미엄 컷 (Chapter 3)</h2><div class="grid">
-<div class="card" data-chapter="3" data-idx="4" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;named/flap_meat_1.mp4&quot;, &quot;EN&quot;: &quot;named/flap_meat_1.mp4&quot;, &quot;ES&quot;: &quot;named/flap_meat_1.mp4&quot;}}, {&quot;src&quot;: {&quot;KR&quot;: &quot;named/flap_meat_2.mp4&quot;, &quot;EN&quot;: &quot;named/flap_meat_2.mp4&quot;, &quot;ES&quot;: &quot;named/flap_meat_2.mp4&quot;}}]" onclick="openPlayer(this)">
+<div class="card" data-chapter="3" data-idx="4" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="3" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;named/flap_meat_1.mp4&quot;, &quot;EN&quot;: &quot;named/flap_meat_1.mp4&quot;, &quot;ES&quot;: &quot;named/flap_meat_1.mp4&quot;}}, {&quot;src&quot;: {&quot;KR&quot;: &quot;named/flap_meat_2.mp4&quot;, &quot;EN&quot;: &quot;named/flap_meat_2.mp4&quot;, &quot;ES&quot;: &quot;named/flap_meat_2.mp4&quot;}}, {&quot;yt&quot;: &quot;gJHKnPVtD8U&quot;, &quot;t&quot;: &quot;치마살&quot;}]" onclick="openPlayer(this)">
   <div class="poster"><img src="clips_web/posters/20251211_145247.jpg" loading="lazy" alt=""><span class="badge premium">★ 프리미엄</span></div>
   <div class="info">
     <div class="idx">#4</div>
     <div class="name-kr">치마살</div>
     <div class="name-en">Beef Flap Meat (Sirloin Flap)</div>
     <div class="meta">★★★ · &quot;Peeled&quot; required. Without this spec, yield loss reaches 40%.</div>
-    <div class="clip-count">영상 2개</div>
+    <div class="clip-count">영상 3개</div>
   </div>
 </div>
-<div class="card" data-chapter="3" data-idx="7" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;named/rib_fingers.mp4&quot;, &quot;EN&quot;: &quot;named/rib_fingers.mp4&quot;, &quot;ES&quot;: &quot;named/rib_fingers.mp4&quot;}}]" onclick="openPlayer(this)">
+<div class="card" data-chapter="3" data-idx="7" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;named/rib_fingers.mp4&quot;, &quot;EN&quot;: &quot;named/rib_fingers.mp4&quot;, &quot;ES&quot;: &quot;named/rib_fingers.mp4&quot;}}, {&quot;yt&quot;: &quot;sTvXjPQ7mz8&quot;, &quot;t&quot;: &quot;갈비살(늑간살)&quot;}]" onclick="openPlayer(this)">
   <div class="poster"><img src="clips_web/posters/20251211_151130.jpg" loading="lazy" alt=""><span class="badge premium">★ 프리미엄</span></div>
   <div class="info">
     <div class="idx">#7</div>
     <div class="name-kr">늑간살</div>
     <div class="name-en">Rib Fingers (Intercostal)</div>
     <div class="meta">★★☆ · &quot;Peeled&quot; — membrane and bone-side tissue fully removed.</div>
-    <div class="clip-count">영상 1개</div>
+    <div class="clip-count">영상 2개</div>
   </div>
 </div>
 <div class="card" data-chapter="3" data-idx="11" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;src&quot;: {&quot;KR&quot;: &quot;named/eye_of_round_1.mp4&quot;, &quot;EN&quot;: &quot;named/eye_of_round_1.mp4&quot;, &quot;ES&quot;: &quot;named/eye_of_round_1.mp4&quot;}}, {&quot;src&quot;: {&quot;KR&quot;: &quot;named/eye_of_round_2.mp4&quot;, &quot;EN&quot;: &quot;named/eye_of_round_2.mp4&quot;, &quot;ES&quot;: &quot;named/eye_of_round_2.mp4&quot;}}]" onclick="openPlayer(this)">
@@ -841,34 +1275,34 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 2개</div>
   </div>
 </div>
-<div class="card" data-chapter="3" data-idx="1" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge premium">★ 프리미엄</span></div>
+<div class="card" data-chapter="3" data-idx="1" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="2" data-clips="[{&quot;yt&quot;: &quot;EPJ5b5ha65o&quot;, &quot;t&quot;: &quot;토시살 손질법&quot;}, {&quot;yt&quot;: &quot;K1iRhapU3hs&quot;, &quot;t&quot;: &quot;토시살 진열법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/EPJ5b5ha65o/hqdefault.jpg" loading="lazy" alt=""><span class="badge premium">★ 프리미엄</span></div>
   <div class="info">
     <div class="idx">#1</div>
     <div class="name-kr">토시살</div>
     <div class="name-en">Hanger Steak, Cleaned</div>
     <div class="meta">★★★ · &quot;Peeled/Denuded&quot; — Membrane must be fully removed before delivery.</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 2개</div>
   </div>
 </div>
-<div class="card" data-chapter="3" data-idx="2" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge premium">★ 프리미엄</span></div>
+<div class="card" data-chapter="3" data-idx="2" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;2v-xAnMh5k8&quot;, &quot;t&quot;: &quot;제비추리&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/2v-xAnMh5k8/hqdefault.jpg" loading="lazy" alt=""><span class="badge premium">★ 프리미엄</span></div>
   <div class="info">
     <div class="idx">#2</div>
     <div class="name-kr">제비추리</div>
     <div class="name-en">Shoulder Tender (Teres Major)</div>
     <div class="meta">★★★ · &quot;Whole&quot; form only. Do NOT accept pre-sliced.</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
-<div class="card" data-chapter="3" data-idx="3" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge premium">★ 프리미엄</span></div>
+<div class="card" data-chapter="3" data-idx="3" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;FTqxRaGl1_Q&quot;, &quot;t&quot;: &quot;안창살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/FTqxRaGl1_Q/hqdefault.jpg" loading="lazy" alt=""><span class="badge premium">★ 프리미엄</span></div>
   <div class="info">
     <div class="idx">#3</div>
     <div class="name-kr">안창살</div>
     <div class="name-en">Inside Skirt Steak, Peeled</div>
     <div class="meta">★★★ · INSIDE skirt only — not Outside. Inside = correct Korean Anchangsal.</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="3" data-idx="5" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -881,14 +1315,14 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="3" data-idx="6" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge premium">★ 프리미엄</span></div>
+<div class="card" data-chapter="3" data-idx="6" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;nOLTB7sIfaQ&quot;, &quot;t&quot;: &quot;부채살 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/nOLTB7sIfaQ/hqdefault.jpg" loading="lazy" alt=""><span class="badge premium">★ 프리미엄</span></div>
   <div class="info">
     <div class="idx">#6</div>
     <div class="name-kr">부채살</div>
     <div class="name-en">Flat Iron (Top Blade)</div>
     <div class="meta">★★☆ · Must be separated from Shoulder Clod. Verify clean seam.</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="3" data-idx="8" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -911,14 +1345,14 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     <div class="clip-count">영상 없음</div>
   </div>
 </div>
-<div class="card" data-chapter="3" data-idx="10" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
-  <div class="poster"><div class="no-poster">촬영 필요</div><span class="badge premium">★ 프리미엄</span></div>
+<div class="card" data-chapter="3" data-idx="10" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="1" data-clip-count="1" data-clips="[{&quot;yt&quot;: &quot;-n-5lQY8O4Q&quot;, &quot;t&quot;: &quot;립아이스테이크(+알등심스테이크) 손질법&quot;}]" onclick="openPlayer(this)">
+  <div class="poster"><img src="https://i.ytimg.com/vi/-n-5lQY8O4Q/hqdefault.jpg" loading="lazy" alt=""><span class="badge premium">★ 프리미엄</span></div>
   <div class="info">
     <div class="idx">#10</div>
     <div class="name-kr">알등심</div>
     <div class="name-en">Ribeye Roll, Export Style</div>
     <div class="meta">★★☆ · &quot;Lip-off&quot; required. Lip-on = excess fat = waste.</div>
-    <div class="clip-count">영상 없음</div>
+    <div class="clip-count">영상 1개</div>
   </div>
 </div>
 <div class="card" data-chapter="3" data-idx="12" data-species="소" data-bestseller="0" data-premium="1" data-has-coverage="0" data-clip-count="0" data-clips="[]" style="cursor:default">
@@ -1173,6 +1607,7 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
     </div>
     <div class="modal-body">
       <video id="player" controls preload="metadata"></video>
+      <iframe id="yt" title="video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe>
       <div class="clip-tabs" id="clip-tabs"></div>
       <div class="clip-info" id="clip-info"></div>
     </div>
@@ -1184,6 +1619,7 @@ main { padding: 20px; max-width: 1600px; margin: 0 auto; }
 <script>
 const modalBg = document.getElementById('modal-bg');
 const player = document.getElementById('player');
+const yt = document.getElementById('yt');
 const modalTitle = document.getElementById('modal-title');
 const clipTabs = document.getElementById('clip-tabs');
 const clipInfo = document.getElementById('clip-info');
@@ -1195,6 +1631,19 @@ let currentCard = null;
 function playForCard(card, clipIndex=0) {
   const c = JSON.parse(card.dataset.clips)[clipIndex];
   if (!c) return;
+  player.hidden = !!c.yt; yt.hidden = !c.yt;
+  if (c.yt) {
+    player.pause(); player.removeAttribute('src');
+    const u = 'https://www.youtube.com/embed/' + c.yt + '?autoplay=1&rel=0&playsinline=1';
+    if (yt.getAttribute('src') !== u) yt.src = u;
+    clipInfo.innerHTML = '';
+    const a = document.createElement('a');
+    a.href = 'https://youtu.be/' + c.yt; a.target = '_blank'; a.rel = 'noopener'; a.style.color = '#8cf';
+    a.textContent = '한국어 영상 · YouTube 에서 보기 (Korean video)';
+    clipInfo.append(a);
+    return;
+  }
+  yt.removeAttribute('src');
   player.src = c.src ? c.src[currentLang] : 'clips_web/' + c.f;
   clipInfo.textContent = c.src ? '' : (c.t || '');
   player.load();
@@ -1211,7 +1660,7 @@ function openPlayer(card) {
   if (clips.length > 1) clips.forEach((c, i) => {
     const btn = document.createElement('button');
     btn.className = 'clip-tab' + (i === 0 ? ' active' : '');
-    btn.textContent = c.src ? '영상 ' + (i + 1) : `${i+1}. ${c.d} · Q:${c.q}`;
+    btn.textContent = c.yt ? '▶ ' + c.t : c.src ? '영상 ' + (i + 1) : `${i+1}. ${c.d} · Q:${c.q}`;
     btn.onclick = () => {
       clipTabs.querySelectorAll('.clip-tab').forEach(t=>t.classList.remove('active'));
       btn.classList.add('active');
@@ -1236,7 +1685,8 @@ document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', 
 function closePlayer() {
   modalBg.classList.remove('active');
   player.pause();
-  player.src = '';
+  player.removeAttribute('src');
+  yt.removeAttribute('src');
 }
 
 // Filters

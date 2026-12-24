@@ -124,8 +124,6 @@
     font-size: 0.85em;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    position: sticky;
-    top: 50px;
     z-index: 10;
   }
   .checklist-table thead th.pork-hdr { background: var(--pork); }
@@ -195,7 +193,6 @@
     .spec-card { flex-direction: column; gap: 8px; }
     .spec-names { min-width: auto; }
     .checklist-table { font-size: 0.8em; }
-    .checklist-table thead th { top: 42px; }
   }
 
   .cut-card {
@@ -237,89 +234,19 @@
   .badge-new { background: var(--new-badge); color: white; }
   .badge-gift { background: var(--gift-badge); color: white; }
 
-  .video-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 6px 14px;
-    background: #E53935;
-    color: white;
-    border-radius: 20px;
-    text-decoration: none;
-    font-size: 0.82em;
-    font-weight: 600;
-    transition: background 0.3s, transform 0.2s;
-    white-space: nowrap;
-  }
-  .video-link:hover { background: #C62828; transform: scale(1.05); }
-  .video-link::before { content: "\25B6"; font-size: 0.75em; }
-
-  /* Video thumbnail cards */
-  .video-thumbs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin: 12px 0;
-  }
-  .video-thumb {
-    position: relative;
-    display: inline-block;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
-    transition: transform 0.2s, box-shadow 0.2s;
-    width: 200px;
-    text-decoration: none;
-  }
-  .video-thumb:hover {
-    transform: translateY(-3px) scale(1.03);
-    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
-  }
-  .video-thumb img {
-    width: 200px;
-    height: 113px;
-    object-fit: cover;
-    display: block;
-  }
-  .video-thumb .play-overlay {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 44px;
-    height: 44px;
-    background: rgba(229,57,53,0.9);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    pointer-events: none;
-  }
-  .video-thumb .play-overlay::after {
-    content: "";
-    display: block;
-    width: 0;
-    height: 0;
-    border-style: solid;
-    border-width: 8px 0 8px 14px;
-    border-color: transparent transparent transparent white;
-    margin-left: 3px;
-  }
-  .video-thumb .thumb-label {
-    background: rgba(0,0,0,0.75);
-    color: white;
-    font-size: 0.72em;
-    font-weight: 600;
-    padding: 4px 8px;
-    text-align: center;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
+  /* Cut photos (2026-12-23: 영상은 영상 매뉴얼로 옮기고 여기는 사진만) */
+  .cut-photos { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
+  .cut-photo { margin: 0; width: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.12); background: #222; }
+  .cut-photo img { width: 100%; height: 113px; object-fit: cover; display: block; }
+  .cut-photo figcaption { color: #fff; font-size: 0.72em; font-weight: 600; padding: 4px 8px; text-align: center; }
+  .photo-credit { font-size: 0.72em; color: #777; margin: 4px 0 24px; }
   @media (max-width: 600px) {
-    .video-thumb { width: 150px; }
-    .video-thumb img { width: 150px; height: 85px; }
-    .video-thumb .play-overlay { width: 36px; height: 36px; }
+    .checklist-table { font-size: 0.72em; }
+    .checklist-table thead th { padding: 8px 3px; font-size: 0.78em; letter-spacing: 0; width: auto !important; }
+    .checklist-table tbody td { padding: 6px 3px; overflow-wrap: anywhere; }
+    .checklist-table .type-icon, .checklist-table thead th:nth-child(2) { display: none; }
+    .checklist-table tbody td:first-child img, .checklist-table tbody td:first-child span { width: 58px !important; height: 46px !important; }
+    .checklist-table .plu-cell { overflow-wrap: normal; }
   }
 
   /* Product photos */
@@ -517,8 +444,8 @@
     <span class="cut-name">Five-Layer Pork Belly (Ogyeopsal / Samgyeop)</span>
     <span class="cut-name-kr">오겹살 (삼겹)</span>
     <span class="plu-badge">PLU 9207</span>
-    <a href="https://youtu.be/RNL2IWRhJ44" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/RNL2IWRhJ44/hqdefault.jpg" alt="Five-Layer Pork Belly (Ogyeopsal / Samgyeop)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Grilling:</strong> Most common use; cut to customer's preferred thickness</li>
@@ -547,8 +474,8 @@
   <div class="cut-header">
     <span class="cut-name">Pork Collar (Moksal)</span>
     <span class="cut-name-kr">목살</span>
-    <a href="https://youtube.com/shorts/NCuc3MkBpnQ" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/NCuc3MkBpnQ/hqdefault.jpg" alt="Pork Collar (Moksal)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Grilling:</strong> Most common; cut to preferred thickness</li>
@@ -577,8 +504,8 @@
     
     <span class="cut-name">Pork Neck Trim (Mokdeolmisal)</span>
     <span class="cut-name-kr">목덜미살</span>
-    <a href="https://youtu.be/8Hlq5aPlDZc?si=1_zWbT391wIORvbM" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/8Hlq5aPlDZc/hqdefault.jpg" alt="Pork Neck Trim (Mokdeolmisal)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul><li><strong>Grilling:</strong> Slice thin at 2-3 mm</li></ul>
   <h3>2. Basic Preparation &amp; Display</h3>
@@ -600,8 +527,8 @@
     
     <span class="cut-name">Pork Cheek (Ppolsal)</span>
     <span class="cut-name-kr">뽈살</span>
-    <a href="https://youtu.be/ZkE5qh8tvLE?si=tScAbn_yNX3Yfa84" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/ZkE5qh8tvLE/hqdefault.jpg" alt="Pork Cheek (Ppolsal)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Grilling:</strong> Cut 0.7-1 cm (not too thin)</li>
@@ -627,8 +554,8 @@
     
     <span class="cut-name">Pork Belly Triangle (Samgaksal)</span>
     <span class="cut-name-kr">삼각살</span>
-    <a href="https://youtu.be/TN0q8q7NX7c?si=9LgWWIJuj83knu7A" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/TN0q8q7NX7c/hqdefault.jpg" alt="Pork Belly Triangle (Samgaksal)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Grilling:</strong> 0.7-1 cm</li>
@@ -653,8 +580,8 @@
   <div class="cut-header">
     <span class="cut-name">Handmade Scored Royal Grill (Suje Kaljip Wanggui)</span>
     <span class="cut-name-kr">수제칼집왕구이</span>
-    <a href="https://youtu.be/nzLIrSzb198" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/nzLIrSzb198/hqdefault.jpg" alt="Handmade Scored Royal Grill (Suje Kaljip Wanggui)" loading="lazy"></figure></div>
   <h3>1. Basic Preparation &amp; Display</h3>
   <ul>
     <li>Butterfly-cut pork collar at 1.5 cm, score both sides closely in diagonal cross-hatch</li>
@@ -673,8 +600,8 @@
     <span class="cut-name">Pork Jowl (Hangjeongsal)</span>
     <span class="cut-name-kr">항정살</span>
     <span class="plu-badge">PLU 9158</span>
-    <a href="https://youtu.be/Rp3VBQoKkJA" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/Rp3VBQoKkJA/hqdefault.jpg" alt="Pork Jowl (Hangjeongsal)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Grilling:</strong> Remove fat, straight-cut or diagonal-cut</li>
@@ -695,8 +622,8 @@
     <span class="cut-name">Pork Shoulder (Apdarisal) &mdash; Gochujang &amp; Soy Bulgogi</span>
     <span class="cut-name-kr">앞다리살 (고추장/간장 불고기)</span>
     <span class="plu-badge">PLU 9212</span>
-    <a href="https://youtu.be/1ZGtoBFoeds" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/1ZGtoBFoeds/hqdefault.jpg" alt="Pork Shoulder (Apdarisal) — Gochujang &amp; Soy Bulgogi" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Stew:</strong> Two pinky-finger joints</li>
@@ -724,8 +651,8 @@
     <span class="cut-name">Pork Back Ribs (Deunggalbi)</span>
     <span class="cut-name-kr">등갈비</span>
     <span class="plu-badge">PLU 9319</span>
-    <a href="https://youtube.com/shorts/UV0MYZ2Nh9E?feature=share" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/UV0MYZ2Nh9E/hqdefault.jpg" alt="Pork Back Ribs (Deunggalbi)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul><li><strong>Steamed (Jjim)</strong> / <strong>Grilling / Charcoal grill</strong></li></ul>
   <h3>2. Preparation</h3>
@@ -747,8 +674,8 @@
     <span class="cut-name">Pork Tenderloin (Ansim)</span>
     <span class="cut-name-kr">안심</span>
     <span class="plu-badge">PLU 9224</span>
-    <a href="https://youtube.com/shorts/O2ehR2PaBfc" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/O2ehR2PaBfc/hqdefault.jpg" alt="Pork Tenderloin (Ansim)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Ground meat</strong></li>
@@ -769,8 +696,8 @@
     <span class="cut-name">Pork Loin (Deungsim)</span>
     <span class="cut-name-kr">등심</span>
     <span class="plu-badge">PLU 9224</span>
-    <a href="https://youtube.com/shorts/AgOhpiQ7gcU?feature=share" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/AgOhpiQ7gcU/hqdefault.jpg" alt="Pork Loin (Deungsim)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Ground meat</strong></li>
@@ -792,12 +719,11 @@
   <div class="cut-header">
     <span class="cut-name">Sareureu Samgyeopsal (Shaved Pork Belly)</span>
     <span class="cut-name-kr">사르르삼겹살 (대패삼겹살)</span>
-    <a href="https://youtube.com/shorts/vxB-pTSzaFI" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/vxB-pTSzaFI/hqdefault.jpg" alt="Sareureu Samgyeopsal (Shaved Pork Belly)" loading="lazy"></figure><figure class="cut-photo"><img src="https://i.ytimg.com/vi/HgIaspAwaU8/hqdefault.jpg" alt="Sareureu Samgyeopsal (Shaved Pork Belly)" loading="lazy"></figure></div>
   <div class="cut-header" style="margin-top:-10px;">
     <span class="cut-name" style="font-size:1.1em;">Sareureu Moksal (Shaved Pork Collar)</span>
     <span class="cut-name-kr">사르르목살 (대패목살)</span>
-    <a href="https://youtube.com/shorts/HgIaspAwaU8" class="video-link" target="_blank">Ver Video</a>
   </div>
   <h3>1. Sareureu Samgyeopsal</h3>
   <ul>
@@ -821,12 +747,11 @@
   <div class="cut-header">
     <span class="cut-name">Old-Style Samgyeopsal (Yetnal)</span>
     <span class="cut-name-kr">옛날삼겹살</span>
-    <a href="https://youtu.be/TxE3WeOZXs0" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/TxE3WeOZXs0/hqdefault.jpg" alt="Old-Style Samgyeopsal (Yetnal)" loading="lazy"></figure><figure class="cut-photo"><img src="https://i.ytimg.com/vi/CduGGVylYJ8/hqdefault.jpg" alt="Old-Style Samgyeopsal (Yetnal)" loading="lazy"></figure></div>
   <div class="cut-header" style="margin-top:-10px;">
     <span class="cut-name" style="font-size:1.1em;">Old-Style Moksal (Yetnal)</span>
     <span class="cut-name-kr">옛날목살</span>
-    <a href="https://youtube.com/shorts/CduGGVylYJ8" class="video-link" target="_blank">Ver Video</a>
   </div>
   <h3>1. Old-Style Samgyeopsal</h3>
   <ul>
@@ -853,8 +778,8 @@
   <div class="cut-header">
     <span class="cut-name">Upper Loin / Chuck Roll (Wit-Deungsim / Salchi-Deungsim)</span>
     <span class="cut-name-kr">윗등심 (살치등심)</span>
-    <a href="https://youtu.be/agKi4m7x5xQ" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/agKi4m7x5xQ/hqdefault.jpg" alt="Upper Loin / Chuck Roll (Wit-Deungsim / Salchi-Deungsim)" loading="lazy"></figure></div>
   <h3>1. Preparation &amp; Display</h3>
   <ul>
     <li>Remove connecting flap to lower loin &rarr; sell as "Kkot-deungsim soup meat" (cut or skin-packed)</li>
@@ -877,8 +802,8 @@
   <div class="cut-header">
     <span class="cut-name">Lower Loin / Ribeye (Saeu-Deungsim)</span>
     <span class="cut-name-kr">아랫등심 (새우등심)</span>
-    <a href="https://youtu.be/ZwVv3YTZfK0" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/ZwVv3YTZfK0/hqdefault.jpg" alt="Lower Loin / Ribeye (Saeu-Deungsim)" loading="lazy"></figure></div>
   <h3>1. Preparation &amp; Display</h3>
   <ul>
     <li>Eye of loin: remove fat &amp; membrane between layers. Shrimp portion: remove fat only (NOT membrane). Remove fat between shrimp and loin flap (don't separate flap)</li>
@@ -896,8 +821,8 @@
   <div class="cut-header">
     <span class="cut-name">Lower Loin / Lip-Eye Ribeye</span>
     <span class="cut-name-kr">아랫등심 (립아이등심)</span>
-    <a href="https://youtu.be/-n-5lQY8O4Q" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/-n-5lQY8O4Q/hqdefault.jpg" alt="Lower Loin / Lip-Eye Ribeye" loading="lazy"></figure></div>
   <h3>1. Preparation</h3>
   <ul><li>Can be processed into Lip-Eye Steak and Eye-of-Loin (al-deungsim)</li></ul>
   <h3>2. Precautions</h3>
@@ -914,9 +839,8 @@
   <div class="cut-header">
     <span class="cut-name">Striploin (Chaekkeut)</span>
     <span class="cut-name-kr">채끝</span>
-    <a href="https://youtu.be/-FsAPERfgfM?si=xQ9sPZjf2-Vqj7Js" class="video-link" target="_blank">Video Grado A</a>
-    <a href="https://youtu.be/jMXOt_EkXJc" class="video-link" target="_blank">Video Grado B</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/-FsAPERfgfM/hqdefault.jpg" alt="Striploin (Chaekkeut)" loading="lazy"><figcaption>Grado A</figcaption></figure><figure class="cut-photo"><img src="https://i.ytimg.com/vi/jMXOt_EkXJc/hqdefault.jpg" alt="Striploin (Chaekkeut)" loading="lazy"><figcaption>Grado B</figcaption></figure></div>
   <h3>1. Preparation &amp; Display</h3>
   <ul>
     <li>Mix A &amp; B (boseop side) &mdash; one slice each, two per pack</li>
@@ -938,8 +862,8 @@
   <div class="cut-header">
     <span class="cut-name">Beef Tenderloin (Ansim)</span>
     <span class="cut-name-kr">안심</span>
-    <a href="https://youtu.be/zdPX6ViGhOE?si=h5tnGQCVE2eNVGb1" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/zdPX6ViGhOE/hqdefault.jpg" alt="Beef Tenderloin (Ansim)" loading="lazy"></figure></div>
   <h3>1. Trimming &amp; Precautions</h3>
   <ul>
     <li>Start peeling silver skin from tail end for clean removal</li>
@@ -957,8 +881,8 @@
     <span class="cut-name">Top Blade / Flat Iron (Buchaesal)</span>
     <span class="cut-name-kr">부채살</span>
     <span class="plu-badge">PLU 9153</span>
-    <a href="https://youtu.be/nOLTB7sIfaQ" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/nOLTB7sIfaQ/hqdefault.jpg" alt="Top Blade / Flat Iron (Buchaesal)" loading="lazy"></figure></div>
   <h3>1. Trimming &amp; Precautions</h3>
   <ul>
     <li>Grade A = tail (leaf-shaped), Grade B = head. Very head portion (1-4 cm): remove only thick sinew</li>
@@ -972,8 +896,8 @@
     <span class="cut-name">Intercostal / Rib Finger (Neukgansal / Galbisal)</span>
     <span class="cut-name-kr">늑간살 (갈비살)</span>
     <span class="plu-badge">PLU 9215</span>
-    <a href="https://youtu.be/sTvXjPQ7mz8" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/sTvXjPQ7mz8/hqdefault.jpg" alt="Intercostal / Rib Finger (Neukgansal / Galbisal)" loading="lazy"></figure></div>
   <h3>1. Trimming &amp; Precautions</h3>
   <ul>
     <li>Remove surface hard fat, membrane, and bone fragments from sides</li>
@@ -988,8 +912,8 @@
   <div class="cut-header">
     <span class="cut-name">Korean Beef Short Ribs &mdash; Braised (Hanwoo Galbi Jjim)</span>
     <span class="cut-name-kr">한우갈비 (찜용)</span>
-    <a href="https://youtu.be/CwxYgz1XUAQ" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/CwxYgz1XUAQ/hqdefault.jpg" alt="Korean Beef Short Ribs — Braised (Hanwoo Galbi Jjim)" loading="lazy"></figure></div>
   <h3>1. Trimming &amp; Precautions</h3>
   <ul>
     <li>Braising: 2.5 cm on bone saw &mdash; cut BONE ONLY (cutting meat loses pieces!)</li>
@@ -1007,8 +931,8 @@
     <span class="cut-name">LA-Style Short Ribs (LA Galbi)</span>
     <span class="cut-name-kr">LA갈비</span>
     <span class="plu-badge">PLU 9205</span>
-    <a href="https://youtu.be/76rAqbfqAUA" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/76rAqbfqAUA/hqdefault.jpg" alt="LA-Style Short Ribs (LA Galbi)" loading="lazy"></figure></div>
   <h3>1. Grilling</h3>
   <ul>
     <li>Cut 1.0-1.3 cm. Clean-trim top fat and bottom membrane</li>
@@ -1029,8 +953,8 @@
     
     <span class="cut-name">LA Galbi Gift Set Display</span>
     <span class="cut-name-kr">LA갈비 선물세트 진열</span>
-    <a href="https://youtu.be/-LpjcD2-zuk?si=xhSyfRyTt1j3zC4k" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/-LpjcD2-zuk/hqdefault.jpg" alt="LA Galbi Gift Set Display" loading="lazy"></figure></div>
 </div>
 
 <!-- Chimasal -->
@@ -1039,8 +963,8 @@
     <span class="cut-name">Outside Skirt Steak (Chimasal)</span>
     <span class="cut-name-kr">치마살</span>
     <span class="plu-badge">PLU 9134</span>
-    <a href="https://youtube.com/shorts/gJHKnPVtD8U" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/gJHKnPVtD8U/hqdefault.jpg" alt="Outside Skirt Steak (Chimasal)" loading="lazy"></figure></div>
   <h3>1. Trimming &amp; Precautions</h3>
   <ul>
     <li>Remove membrane &amp; fat from both surfaces</li>
@@ -1056,8 +980,8 @@
     <span class="cut-name">Hanging Tender (Jebichuri)</span>
     <span class="cut-name-kr">제비추리</span>
     <span class="plu-badge">PLU SPEC</span>
-    <a href="https://youtu.be/2v-xAnMh5k8?si=r4qfjMBFNTivG7zr" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/2v-xAnMh5k8/hqdefault.jpg" alt="Hanging Tender (Jebichuri)" loading="lazy"></figure></div>
   <h3>1. Trimming &amp; Precautions</h3>
   <ul>
     <li>Remove surface fat, cut straight</li>
@@ -1071,9 +995,8 @@
     <span class="cut-name">Hanger Steak (Tosisal)</span>
     <span class="cut-name-kr">토시살</span>
     <span class="plu-badge">PLU SPEC</span>
-    <a href="https://youtu.be/EPJ5b5ha65o" class="video-link" target="_blank">Video de Corte</a>
-    <a href="https://youtube.com/shorts/K1iRhapU3hs" class="video-link" target="_blank">Video de Exhibición</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/EPJ5b5ha65o/hqdefault.jpg" alt="Hanger Steak (Tosisal)" loading="lazy"><figcaption>Corte</figcaption></figure><figure class="cut-photo"><img src="https://i.ytimg.com/vi/K1iRhapU3hs/hqdefault.jpg" alt="Hanger Steak (Tosisal)" loading="lazy"><figcaption>Exhibición</figcaption></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Be careful not to lose meat when trimming fat</li>
@@ -1087,8 +1010,8 @@
     <span class="cut-name">Inside Skirt Steak (Anchangsal)</span>
     <span class="cut-name-kr">안창살</span>
     <span class="plu-badge">PLU SPEC</span>
-    <a href="https://youtu.be/FTqxRaGl1_Q" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/FTqxRaGl1_Q/hqdefault.jpg" alt="Inside Skirt Steak (Anchangsal)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Thick end = Grade A, Thin end = Grade B</li>
@@ -1102,8 +1025,8 @@
   <div class="cut-header">
     <span class="cut-name">Flap Meat / Brisket Skirt (Apchimasal)</span>
     <span class="cut-name-kr">앞치마살 (치마뱃살)</span>
-    <a href="https://youtube.com/shorts/QAh3rTgOd9I" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/QAh3rTgOd9I/hqdefault.jpg" alt="Flap Meat / Brisket Skirt (Apchimasal)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>For 699 display: mix A &amp; B well</li>
@@ -1118,8 +1041,8 @@
     <span class="cut-name">Boneless Short Rib (Eopjinansal)</span>
     <span class="cut-name-kr">업진안살 (업진갈비살)</span>
     <span class="plu-badge">PLU SPEC</span>
-    <a href="https://youtu.be/D-jOr1N8FuU" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/D-jOr1N8FuU/hqdefault.jpg" alt="Boneless Short Rib (Eopjinansal)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>For 699 display: mix A &amp; B well</li>
@@ -1132,8 +1055,8 @@
   <div class="cut-header">
     <span class="cut-name">Brisket (Yangji / Chadol-Yangji)</span>
     <span class="cut-name-kr">양지 (차돌양지)</span>
-    <a href="https://youtu.be/cVNZPenQngA" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/cVNZPenQngA/hqdefault.jpg" alt="Brisket (Yangji / Chadol-Yangji)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Soup meat</strong> (most common) / <strong>Braised</strong> / <strong>Yukgaejang</strong> / <strong>Boiled</strong></li>
@@ -1149,8 +1072,8 @@
   <div class="cut-header">
     <span class="cut-name">Beef Shank (Arongsatae / Arong-kkodeulsal)</span>
     <span class="cut-name-kr">아롱사태</span>
-    <a href="https://youtube.com/shorts/R0D9LTEQNIc" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/R0D9LTEQNIc/hqdefault.jpg" alt="Beef Shank (Arongsatae / Arong-kkodeulsal)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul>
     <li><strong>Boiled / Steamed:</strong> Top recommendation</li>
@@ -1200,8 +1123,8 @@
   <div class="cut-header">
     <span class="cut-name">Bottom Sirloin / Tri-Tip Area (Boseopsal)</span>
     <span class="cut-name-kr">설도 (보섭살)</span>
-    <a href="https://youtu.be/DwuBp7lMAgg" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/DwuBp7lMAgg/hqdefault.jpg" alt="Bottom Sirloin / Tri-Tip Area (Boseopsal)" loading="lazy"></figure></div>
   <h3>1. Uses</h3>
   <ul><li><strong>Bulgogi / Shabu</strong> / <strong>Tartare / Sashimi</strong> / <strong>Baby food / Ground / Japchae / Skewers</strong> / <strong>Grilling</strong> / <strong>Yukjeon</strong></li></ul>
   <h3>2. Precautions</h3>
@@ -1217,8 +1140,8 @@
   <div class="cut-header">
     <span class="cut-name">Tri-Tip / Golden Blossom (Hwanggeum-kkotsal)</span>
     <span class="cut-name-kr">설도 (삼각살 = 황금꽃살)</span>
-    <a href="https://youtu.be/I85i7NRdgiI" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/I85i7NRdgiI/hqdefault.jpg" alt="Tri-Tip / Golden Blossom (Hwanggeum-kkotsal)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Marbling varies greatly &mdash; select well-marbled for "Golden Blossom" processing</li>
@@ -1231,8 +1154,8 @@
   <div class="cut-header">
     <span class="cut-name">Round Cap / Tender Round (Yeongaksal)</span>
     <span class="cut-name-kr">설깃 (설깃머리 = 연각살)</span>
-    <a href="https://youtu.be/Y8Ea6YEso1Y" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/Y8Ea6YEso1Y/hqdefault.jpg" alt="Round Cap / Tender Round (Yeongaksal)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Mix A &amp; B when displaying. Grade B: 1.5 cm + mandatory scoring</li>
@@ -1247,8 +1170,8 @@
   <div class="cut-header">
     <span class="cut-name">Silk Cut (Bidansal)</span>
     <span class="cut-name-kr">설깃 (몸통 = 비단살)</span>
-    <a href="https://youtu.be/Pr54fQsP4_8" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/Pr54fQsP4_8/hqdefault.jpg" alt="Silk Cut (Bidansal)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Remove membrane/fat, roll in plastic wrap for "Silk Cut"</li>
@@ -1276,8 +1199,8 @@
   <div class="cut-header">
     <span class="cut-name">Chuck Tender Blossom (Nunkkot-Jeongaksal)</span>
     <span class="cut-name-kr">전각 (눈꽃전각살)</span>
-    <a href="https://youtu.be/bGkNUlSxSdQ" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/bGkNUlSxSdQ/hqdefault.jpg" alt="Chuck Tender Blossom (Nunkkot-Jeongaksal)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Remove membrane/fat, roll in plastic to shape</li>
@@ -1290,8 +1213,8 @@
   <div class="cut-header">
     <span class="cut-name">High-Protein Roast Grill (Godanbaek-Roseu)</span>
     <span class="cut-name-kr">전각 (고단백로스구이)</span>
-    <a href="https://youtu.be/RKrlmtlDRnI" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/RKrlmtlDRnI/hqdefault.jpg" alt="High-Protein Roast Grill (Godanbaek-Roseu)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Remove membrane/fat, roll in plastic to shape</li>
@@ -1304,8 +1227,8 @@
   <div class="cut-header">
     <span class="cut-name">Petit Tender (Ppeutitendeo)</span>
     <span class="cut-name-kr">전각 (쁘띠텐더)</span>
-    <a href="https://youtu.be/nqkj9SiuiIk" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/nqkj9SiuiIk/hqdefault.jpg" alt="Petit Tender (Ppeutitendeo)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Remove surface membrane/fat, cut bite-size for display</li>
@@ -1318,8 +1241,8 @@
   <div class="cut-header">
     <span class="cut-name">Marinated Bulgogi from Chuck Tender</span>
     <span class="cut-name-kr">전각 (양념불고기)</span>
-    <a href="https://youtu.be/X3fq1tXxYPc" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/X3fq1tXxYPc/hqdefault.jpg" alt="Marinated Bulgogi from Chuck Tender" loading="lazy"></figure></div>
   <h3>1. Preparation</h3>
   <ul>
     <li>Everything remaining after Blossom, High-Protein, Petit Tender &rarr; wrap in plastic for marinated bulgogi. No trimming needed!</li>
@@ -1332,8 +1255,8 @@
   <div class="cut-header">
     <span class="cut-name">Rump Heart for Tartare (Kkurisal)</span>
     <span class="cut-name-kr">꾸리살 (육회)</span>
-    <a href="https://youtu.be/uXRL_XomrXc" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/uXRL_XomrXc/hqdefault.jpg" alt="Rump Heart for Tartare (Kkurisal)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Remove thick center sinew carefully, then process for tartare</li>
@@ -1346,8 +1269,8 @@
   <div class="cut-header">
     <span class="cut-name">Beef Chuck Roll (Moksim / Kkodolbagi)</span>
     <span class="cut-name-kr">목심 (꼬돌박이)</span>
-    <a href="https://youtube.com/shorts/IcYO4cSR8s0?feature=share" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/IcYO4cSR8s0/hqdefault.jpg" alt="Beef Chuck Roll (Moksim / Kkodolbagi)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Eye-of-chuck = "Kkodolbagi"; rest = marinated bulgogi. No membrane/fat removal for chuck</li>
@@ -1363,8 +1286,8 @@
     <span class="cut-name">Brisket Point (Chadolbagi)</span>
     <span class="cut-name-kr">차돌박이</span>
     <span class="plu-badge">PLU 9162</span>
-    <a href="https://youtu.be/tsXgOJWZIPw?si=27hdgIkLKBkhBztS" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/tsXgOJWZIPw/hqdefault.jpg" alt="Brisket Point (Chadolbagi)" loading="lazy"></figure></div>
   <h3>1. Precautions</h3>
   <ul>
     <li>Thinner end = Grade A, Thicker end = Grade B (same taste, shape difference)</li>
@@ -1379,8 +1302,8 @@
   <div class="cut-header">
     <span class="cut-name">Chuck Flap / Fan Inner (Buchaeansal)</span>
     <span class="cut-name-kr">부채안살 (부채머리살)</span>
-    <a href="https://youtu.be/RJJl0Y9zCxE" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/RJJl0Y9zCxE/hqdefault.jpg" alt="Chuck Flap / Fan Inner (Buchaeansal)" loading="lazy"></figure></div>
 </div>
 
 
@@ -1406,6 +1329,7 @@
   <div class="cut-header">
     <span class="cut-name" style="color:var(--service);">1. Customer Entry</span>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/m6cfAu6MctA/hqdefault.jpg" alt="1. Customer Entry" loading="lazy"></figure><figure class="cut-photo"><img src="https://i.ytimg.com/vi/-5-TBlmM79s/hqdefault.jpg" alt="1. Customer Entry" loading="lazy"></figure></div>
   <h3 class="service-h3">When a customer enters the store</h3>
   <ul>
     <li><strong>First staff to notice:</strong> "Welcome! Hello!" (loud, bright voice)</li>
@@ -1415,7 +1339,6 @@
   </ul>
 
   <h3 class="service-h3">Browsing customers</h3>
-  <a href="https://youtu.be/m6cfAu6MctA" class="video-link" target="_blank">Ver Video</a>
   <ul>
     <li>"Take your time looking around! Let me know if you need anything!"</li>
     <li>If customer shows interest or asks a question &rarr; respond immediately</li>
@@ -1423,7 +1346,6 @@
   </ul>
 
   <h3 class="service-h3">Direct-ordering customers</h3>
-  <a href="https://youtu.be/-5-TBlmM79s" class="video-link" target="_blank">Ver Video</a>
   <ul>
     <li>"Just tell me your preferred thickness and weight, and I'll slice it right away!"</li>
   </ul>
@@ -1434,9 +1356,9 @@
   <div class="cut-header">
     <span class="cut-name" style="color:var(--service);">2. Payment Process</span>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/26gF-6DSBRY/hqdefault.jpg" alt="2. Payment Process" loading="lazy"></figure><figure class="cut-photo"><img src="https://i.ytimg.com/vi/mOVv7f7D2-o/hqdefault.jpg" alt="2. Payment Process" loading="lazy"></figure></div>
 
   <h3 class="service-h3">Scale Measurement</h3>
-  <a href="https://youtu.be/26gF-6DSBRY" class="video-link" target="_blank">Ver Video</a>
   <ul>
     <li>Address the customer first, then proceed with weighing</li>
     <li>"Excuse me! Excluding the container weight, it came to XX grams!"<br>(Guide them to look at the scale, place tray to show zero)</li>
@@ -1444,7 +1366,6 @@
   </ul>
 
   <h3 class="service-h3">POS Payment</h3>
-  <a href="https://youtu.be/mOVv7f7D2-o" class="video-link" target="_blank">Ver Video</a>
   <ul>
     <li>"Let me help you with payment! You purchased XXX today, total is XXX won!"</li>
     <li>"Card received!" (Confirm card/cash/phone)</li>
@@ -1475,8 +1396,8 @@
 <div class="cut-card service">
   <div class="cut-header">
     <span class="cut-name" style="color:var(--service);">3. Points Enrollment &mdash; Persuasion Tips</span>
-    <a href="https://youtu.be/s7lwbbvKz_U" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/s7lwbbvKz_U/hqdefault.jpg" alt="3. Points Enrollment — Persuasion Tips" loading="lazy"></figure></div>
   <div class="tip-box">
     <strong>Why actively recommend to customers who refuse:</strong><br>
     Benefits: event/sale texts, points usable like cash, additional perks<br><br>
@@ -1506,8 +1427,8 @@
 <div class="cut-card service">
   <div class="cut-header">
     <span class="cut-name" style="color:var(--service);">5. New Customer Welcome Package</span>
-    <a href="https://youtu.be/17KU2Oiep2Y" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/17KU2Oiep2Y/hqdefault.jpg" alt="5. New Customer Welcome Package" loading="lazy"></figure></div>
   <div class="script-box">
     "We have a lot of extras to give you, so let me explain!"<br>
     <em>(Show each item to the customer while explaining)</em><br><br>
@@ -1525,8 +1446,8 @@
 <div class="cut-card service">
   <div class="cut-header">
     <span class="cut-name" style="color:var(--service);">6. Customer Exit</span>
-    <a href="https://youtu.be/0d9UJN2OxkU" class="video-link" target="_blank">Ver Video</a>
   </div>
+  <div class="cut-photos"><figure class="cut-photo"><img src="https://i.ytimg.com/vi/0d9UJN2OxkU/hqdefault.jpg" alt="6. Customer Exit" loading="lazy"></figure></div>
   <h3 class="service-h3">Final Farewell</h3>
   <ul>
     <li>"Thank you!! Be happy!!" (One staff at door, opens it for them. Running to the door = guaranteed smile!)</li>
@@ -1722,6 +1643,7 @@
 <table class="checklist-table" id="porkTable">
 <thead>
 <tr>
+  <th class="pork-hdr" style="width:83px;"></th>
   <th class="pork-hdr" style="width:30px;"></th>
   <th class="pork-hdr">Item</th>
   <th class="pork-hdr">Cut</th>
@@ -1733,13 +1655,13 @@
 </thead>
 <tbody>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p01.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly - Samgyupsal - Skin</td><td>Clean Cut - Machine</td><td>1 cm</td><td class="plu-cell">9207</td><td class="check-cell"><input type="checkbox" data-id="p1-prep"></td><td class="check-cell"><input type="checkbox" data-id="p1-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly - Suyuk - Skin</td><td>Clean Cut - Machine</td><td>3 cm</td><td class="plu-cell">9921</td><td class="check-cell"><input type="checkbox" data-id="p2-prep"></td><td class="check-cell"><input type="checkbox" data-id="p2-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Pork Belly - Cross Cut / Skin Less</td><td>Cross</td><td>4 mm</td><td class="plu-cell">9923</td><td class="check-cell"><input type="checkbox" data-id="p3-prep"></td><td class="check-cell"><input type="checkbox" data-id="p3-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p02.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly - Suyuk - Skin</td><td>Clean Cut - Machine</td><td>3 cm</td><td class="plu-cell">9921</td><td class="check-cell"><input type="checkbox" data-id="p2-prep"></td><td class="check-cell"><input type="checkbox" data-id="p2-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p03.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Belly - Cross Cut / Skin Less</td><td>Cross</td><td>4 mm</td><td class="plu-cell">9923</td><td class="check-cell"><input type="checkbox" data-id="p3-prep"></td><td class="check-cell"><input type="checkbox" data-id="p3-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p04.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Belly - Roll / Skin Less</td><td>Honeycomb</td><td>1.5 cm</td><td class="plu-cell">9303</td><td class="check-cell"><input type="checkbox" data-id="p4-prep"></td><td class="check-cell"><input type="checkbox" data-id="p4-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly - Flower Cut / Skin Less</td><td>Clean Cut - Machine</td><td>4 mm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="p5-prep"></td><td class="check-cell"><input type="checkbox" data-id="p5-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p05.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly - Flower Cut / Skin Less</td><td>Clean Cut - Machine</td><td>4 mm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="p5-prep"></td><td class="check-cell"><input type="checkbox" data-id="p5-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p06.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly - Flat / Skin Less</td><td>Clean Cut - Machine</td><td>1 cm</td><td class="plu-cell">9207</td><td class="check-cell"><input type="checkbox" data-id="p6-prep"></td><td class="check-cell"><input type="checkbox" data-id="p6-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p07.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly Half Cut (Skin Less)</td><td>Clean Cut - Machine</td><td>1.5/1 cm</td><td class="plu-cell">9304</td><td class="check-cell"><input type="checkbox" data-id="p7-prep"></td><td class="check-cell"><input type="checkbox" data-id="p7-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly - Suyuk (Skin Less)</td><td>Clean Cut - Machine</td><td>3 cm</td><td class="plu-cell">9924</td><td class="check-cell"><input type="checkbox" data-id="p8-prep"></td><td class="check-cell"><input type="checkbox" data-id="p8-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p08.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly - Suyuk (Skin Less)</td><td>Clean Cut - Machine</td><td>3 cm</td><td class="plu-cell">9924</td><td class="check-cell"><input type="checkbox" data-id="p8-prep"></td><td class="check-cell"><input type="checkbox" data-id="p8-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p09.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Pork Belly Shabu - Flat</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9922</td><td class="check-cell"><input type="checkbox" data-id="p9-prep"></td><td class="check-cell"><input type="checkbox" data-id="p9-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p10.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;</td><td>Pork Belly Shabu - Roll</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9302</td><td class="check-cell"><input type="checkbox" data-id="p10-prep"></td><td class="check-cell"><input type="checkbox" data-id="p10-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p11.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Boneless Pork Shoulder - Steak</td><td>Thick</td><td>1.5 cm</td><td class="plu-cell">9212</td><td class="check-cell"><input type="checkbox" data-id="p11-prep"></td><td class="check-cell"><input type="checkbox" data-id="p11-disp"></td></tr>
@@ -1748,16 +1670,16 @@
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p14.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Mixed Pork for Soup</td><td>Chop</td><td>2-3 cm</td><td class="plu-cell">9206</td><td class="check-cell"><input type="checkbox" data-id="p14-prep"></td><td class="check-cell"><input type="checkbox" data-id="p14-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p15.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Galbi / Honeycomb</td><td>Honeycomb</td><td>1.5 cm</td><td class="plu-cell">9220</td><td class="check-cell"><input type="checkbox" data-id="p15-prep"></td><td class="check-cell"><input type="checkbox" data-id="p15-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p16.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Pork Shoulder Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9313</td><td class="check-cell"><input type="checkbox" data-id="p16-prep"></td><td class="check-cell"><input type="checkbox" data-id="p16-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Pork Shank Steak Bone-In</td><td>Clean Cut - Machine</td><td>1.5 cm</td><td class="plu-cell">9230</td><td class="check-cell"><input type="checkbox" data-id="p17-prep"></td><td class="check-cell"><input type="checkbox" data-id="p17-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p17.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Shank Steak Bone-In</td><td>Clean Cut - Machine</td><td>1.5 cm</td><td class="plu-cell">9230</td><td class="check-cell"><input type="checkbox" data-id="p17-prep"></td><td class="check-cell"><input type="checkbox" data-id="p17-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p18.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Jowl - Hangjeong</td><td>Regular</td><td>1 cm</td><td class="plu-cell">9158</td><td class="check-cell"><input type="checkbox" data-id="p18-prep"></td><td class="check-cell"><input type="checkbox" data-id="p18-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Pork Jowl - Marbling</td><td>Reg - Curved</td><td>0.5 mm</td><td class="plu-cell">9159</td><td class="check-cell"><input type="checkbox" data-id="p19-prep"></td><td class="check-cell"><input type="checkbox" data-id="p19-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Special Set - Pork Jowl</td><td>Assorted Pack</td><td>0.5 mm</td><td class="plu-cell">9160</td><td class="check-cell"><input type="checkbox" data-id="p20-prep"></td><td class="check-cell"><input type="checkbox" data-id="p20-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p19.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Jowl - Marbling</td><td>Reg - Curved</td><td>0.5 mm</td><td class="plu-cell">9159</td><td class="check-cell"><input type="checkbox" data-id="p19-prep"></td><td class="check-cell"><input type="checkbox" data-id="p19-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p20.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Special Set - Pork Jowl</td><td>Assorted Pack</td><td>0.5 mm</td><td class="plu-cell">9160</td><td class="check-cell"><input type="checkbox" data-id="p20-prep"></td><td class="check-cell"><input type="checkbox" data-id="p20-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p21.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Loin Boneless</td><td>Katsu &amp; Fry</td><td>1.5 cm</td><td class="plu-cell">9224</td><td class="check-cell"><input type="checkbox" data-id="p21-prep"></td><td class="check-cell"><input type="checkbox" data-id="p21-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Pork Loin Shabu Roll (Flat OK)</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9227</td><td class="check-cell"><input type="checkbox" data-id="p22-prep"></td><td class="check-cell"><input type="checkbox" data-id="p22-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p22.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Loin Shabu Roll (Flat OK)</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9227</td><td class="check-cell"><input type="checkbox" data-id="p22-prep"></td><td class="check-cell"><input type="checkbox" data-id="p22-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p23.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Mixed Pork Ground</td><td>Ground</td><td>Ground</td><td class="plu-cell">9915</td><td class="check-cell"><input type="checkbox" data-id="p23-prep"></td><td class="check-cell"><input type="checkbox" data-id="p23-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p24.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Baby Back Rib Cut</td><td>Clean Cut</td><td>-</td><td class="plu-cell">9319</td><td class="check-cell"><input type="checkbox" data-id="p24-prep"></td><td class="check-cell"><input type="checkbox" data-id="p24-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Pork Baby Back Ribs - Chain</td><td>Clean Cut - Machine</td><td>3 cm</td><td class="plu-cell">9928</td><td class="check-cell"><input type="checkbox" data-id="p25-prep"></td><td class="check-cell"><input type="checkbox" data-id="p25-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Pork Baby Back Ribs - Whole</td><td>Whole / Skin Out</td><td>-</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="p26-prep"></td><td class="check-cell"><input type="checkbox" data-id="p26-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p25.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Baby Back Ribs - Chain</td><td>Clean Cut - Machine</td><td>3 cm</td><td class="plu-cell">9928</td><td class="check-cell"><input type="checkbox" data-id="p25-prep"></td><td class="check-cell"><input type="checkbox" data-id="p25-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p26.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Baby Back Ribs - Whole</td><td>Whole / Skin Out</td><td>-</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="p26-prep"></td><td class="check-cell"><input type="checkbox" data-id="p26-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p27.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Spare Rib Cut</td><td>Clean Cut</td><td>-</td><td class="plu-cell">9326</td><td class="check-cell"><input type="checkbox" data-id="p27-prep"></td><td class="check-cell"><input type="checkbox" data-id="p27-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p28.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Neck Bone</td><td>Clean Cut - Machine</td><td>5 cm</td><td class="plu-cell">9311</td><td class="check-cell"><input type="checkbox" data-id="p28-prep"></td><td class="check-cell"><input type="checkbox" data-id="p28-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/p29.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Pork Front Feet</td><td>Clean Cut - Machine</td><td>5 cm</td><td class="plu-cell">9306</td><td class="check-cell"><input type="checkbox" data-id="p29-prep"></td><td class="check-cell"><input type="checkbox" data-id="p29-disp"></td></tr>
@@ -1771,6 +1693,7 @@
 <table class="checklist-table" id="beefTable">
 <thead>
 <tr>
+  <th class="beef-hdr" style="width:83px;"></th>
   <th class="beef-hdr" style="width:30px;"></th>
   <th class="beef-hdr">Item</th>
   <th class="beef-hdr">Cut</th>
@@ -1781,49 +1704,50 @@
 </tr>
 </thead>
 <tbody>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Beef Ribeye Thin Sliced - Bulgogi</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9203</td><td class="check-cell"><input type="checkbox" data-id="b1-prep"></td><td class="check-cell"><input type="checkbox" data-id="b1-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b01.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Ribeye Thin Sliced - Bulgogi</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9203</td><td class="check-cell"><input type="checkbox" data-id="b1-prep"></td><td class="check-cell"><input type="checkbox" data-id="b1-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b02.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;</td><td>Beef Ribeye Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9106</td><td class="check-cell"><input type="checkbox" data-id="b2-prep"></td><td class="check-cell"><input type="checkbox" data-id="b2-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Beef Ribeye Saewoo (Shrimp Cut)</td><td>Shrimp</td><td>-</td><td class="plu-cell">9216</td><td class="check-cell"><input type="checkbox" data-id="b3-prep"></td><td class="check-cell"><input type="checkbox" data-id="b3-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b03.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Ribeye Saewoo (Shrimp Cut)</td><td>Shrimp</td><td>-</td><td class="plu-cell">9216</td><td class="check-cell"><input type="checkbox" data-id="b3-prep"></td><td class="check-cell"><input type="checkbox" data-id="b3-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b04.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Ribeye Steak</td><td>Steak</td><td>1.5 cm</td><td class="plu-cell">9138</td><td class="check-cell"><input type="checkbox" data-id="b4-prep"></td><td class="check-cell"><input type="checkbox" data-id="b4-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Special Beef Set</td><td>-</td><td>0.5 cm</td><td class="plu-cell">9171</td><td class="check-cell"><input type="checkbox" data-id="b5-prep"></td><td class="check-cell"><input type="checkbox" data-id="b5-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b05.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Special Beef Set</td><td>-</td><td>0.5 cm</td><td class="plu-cell">9171</td><td class="check-cell"><input type="checkbox" data-id="b5-prep"></td><td class="check-cell"><input type="checkbox" data-id="b5-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b06.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Brisket Shabu (Flat)</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9162</td><td class="check-cell"><input type="checkbox" data-id="b6-prep"></td><td class="check-cell"><input type="checkbox" data-id="b6-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b07.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Brisket Shabu (Roll)</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9163</td><td class="check-cell"><input type="checkbox" data-id="b7-prep"></td><td class="check-cell"><input type="checkbox" data-id="b7-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Brisket Steak</td><td>Steak</td><td>1.5 cm</td><td class="plu-cell">9164</td><td class="check-cell"><input type="checkbox" data-id="b8-prep"></td><td class="check-cell"><input type="checkbox" data-id="b8-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b08.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Brisket Steak</td><td>Steak</td><td>1.5 cm</td><td class="plu-cell">9164</td><td class="check-cell"><input type="checkbox" data-id="b8-prep"></td><td class="check-cell"><input type="checkbox" data-id="b8-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b09.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Brisket Whole</td><td>Whole</td><td>-</td><td class="plu-cell">9166</td><td class="check-cell"><input type="checkbox" data-id="b9-prep"></td><td class="check-cell"><input type="checkbox" data-id="b9-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Navel Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9127</td><td class="check-cell"><input type="checkbox" data-id="b10-prep"></td><td class="check-cell"><input type="checkbox" data-id="b10-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Navel Steak</td><td>Thick Sliced</td><td>1.5 cm</td><td class="plu-cell">9168</td><td class="check-cell"><input type="checkbox" data-id="b11-prep"></td><td class="check-cell"><input type="checkbox" data-id="b11-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b10.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Navel Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">9127</td><td class="check-cell"><input type="checkbox" data-id="b10-prep"></td><td class="check-cell"><input type="checkbox" data-id="b10-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b11.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#10052;&#129385;</td><td>Beef Navel Steak</td><td>Thick Sliced</td><td>1.5 cm</td><td class="plu-cell">9168</td><td class="check-cell"><input type="checkbox" data-id="b11-prep"></td><td class="check-cell"><input type="checkbox" data-id="b11-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b12.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Chuck Top Blade / Steak (Buchaesal)</td><td>Steak</td><td>1.5 cm</td><td class="plu-cell">9153</td><td class="check-cell"><input type="checkbox" data-id="b12-prep"></td><td class="check-cell"><input type="checkbox" data-id="b12-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b13.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Chuck Top Blade Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b13-prep"></td><td class="check-cell"><input type="checkbox" data-id="b13-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b14.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Chuck Flap Tail (Salchisal)</td><td>Galbisal</td><td>0.5 cm</td><td class="plu-cell">9202</td><td class="check-cell"><input type="checkbox" data-id="b14-prep"></td><td class="check-cell"><input type="checkbox" data-id="b14-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b15.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Chuck Flap Steak</td><td>Steak</td><td>1.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b15-prep"></td><td class="check-cell"><input type="checkbox" data-id="b15-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b16.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Eye Round (Hongduggae)</td><td>Steak</td><td>1.5 cm</td><td class="plu-cell">9170</td><td class="check-cell"><input type="checkbox" data-id="b16-prep"></td><td class="check-cell"><input type="checkbox" data-id="b16-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Beef Eye Round Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b17-prep"></td><td class="check-cell"><input type="checkbox" data-id="b17-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Beef Skirt Steak</td><td>Steak</td><td>1.5 cm</td><td class="plu-cell">9134</td><td class="check-cell"><input type="checkbox" data-id="b18-prep"></td><td class="check-cell"><input type="checkbox" data-id="b18-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Beef Skirt Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b19-prep"></td><td class="check-cell"><input type="checkbox" data-id="b19-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b17.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Eye Round Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b17-prep"></td><td class="check-cell"><input type="checkbox" data-id="b17-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b18.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Skirt Steak</td><td>Steak</td><td>1.5 cm</td><td class="plu-cell">9134</td><td class="check-cell"><input type="checkbox" data-id="b18-prep"></td><td class="check-cell"><input type="checkbox" data-id="b18-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b19.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Skirt Shabu</td><td>Clean Cut - Machine</td><td>2 mm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b19-prep"></td><td class="check-cell"><input type="checkbox" data-id="b19-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b20.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Short Rib / 3-Bone (LA Galbi)</td><td>Clean Cut - Machine</td><td>-</td><td class="plu-cell">9205</td><td class="check-cell"><input type="checkbox" data-id="b20-prep"></td><td class="check-cell"><input type="checkbox" data-id="b20-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b21.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Short Rib Bone (For Soup)</td><td>Clean Cut - Machine</td><td>-</td><td class="plu-cell">9156</td><td class="check-cell"><input type="checkbox" data-id="b21-prep"></td><td class="check-cell"><input type="checkbox" data-id="b21-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b22.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Boneless Beef Short Rib (Galbisal)</td><td>3-4 Bones Meat</td><td>0.5 cm</td><td class="plu-cell">9215</td><td class="check-cell"><input type="checkbox" data-id="b22-prep"></td><td class="check-cell"><input type="checkbox" data-id="b22-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Beef Short Rib for Stew</td><td>Clean Cut - Machine</td><td>-</td><td class="plu-cell">9149</td><td class="check-cell"><input type="checkbox" data-id="b23-prep"></td><td class="check-cell"><input type="checkbox" data-id="b23-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Beef Back Rib</td><td>-</td><td>-</td><td class="plu-cell">9167</td><td class="check-cell"><input type="checkbox" data-id="b24-prep"></td><td class="check-cell"><input type="checkbox" data-id="b24-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px;width:80px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon">&#129385;</td><td>Beef Chuck Short Rib w/ Bone</td><td>4 Bones</td><td>-</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b25-prep"></td><td class="check-cell"><input type="checkbox" data-id="b25-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b23.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Short Rib for Stew</td><td>Clean Cut - Machine</td><td>-</td><td class="plu-cell">9149</td><td class="check-cell"><input type="checkbox" data-id="b23-prep"></td><td class="check-cell"><input type="checkbox" data-id="b23-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b24.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Back Rib</td><td>-</td><td>-</td><td class="plu-cell">9167</td><td class="check-cell"><input type="checkbox" data-id="b24-prep"></td><td class="check-cell"><input type="checkbox" data-id="b24-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px;width:80px"><img src="images/checklist-v2/b25.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Chuck Short Rib w/ Bone</td><td>4 Bones</td><td>-</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b25-prep"></td><td class="check-cell"><input type="checkbox" data-id="b25-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b26.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Chuck Short Rib (For Stew)</td><td>Clean Cut - Machine</td><td>-</td><td class="plu-cell">9161</td><td class="check-cell"><input type="checkbox" data-id="b26-prep"></td><td class="check-cell"><input type="checkbox" data-id="b26-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b27.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Chuck Short Rib (Galbisal)</td><td>4 Bones</td><td>0.5 cm</td><td class="plu-cell">9219</td><td class="check-cell"><input type="checkbox" data-id="b27-prep"></td><td class="check-cell"><input type="checkbox" data-id="b27-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b28.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Beef Ground</td><td>Machine</td><td>-</td><td class="plu-cell">9914</td><td class="check-cell"><input type="checkbox" data-id="b28-prep"></td><td class="check-cell"><input type="checkbox" data-id="b28-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b29.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon">&#129385;</td><td>Mixed Beef for Soup</td><td>Hands Special</td><td>-</td><td class="plu-cell">9137</td><td class="check-cell"><input type="checkbox" data-id="b29-prep"></td><td class="check-cell"><input type="checkbox" data-id="b29-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon"></td><td>Hanger Steak / Tosisal (&#53664;&#49884;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b30-prep"></td><td class="check-cell"><input type="checkbox" data-id="b30-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon"></td><td>Shoulder Tender / Jebichuri (&#51228;&#48708;&#52628;&#47532;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b31-prep"></td><td class="check-cell"><input type="checkbox" data-id="b31-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon"></td><td>Inside Skirt / Anchangsal (&#50504;&#52285;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b32-prep"></td><td class="check-cell"><input type="checkbox" data-id="b32-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b30.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Hanger Steak / Tosisal (&#53664;&#49884;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b30-prep"></td><td class="check-cell"><input type="checkbox" data-id="b30-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="https://i.ytimg.com/vi/2v-xAnMh5k8/oar2.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Shoulder Tender / Jebichuri (&#51228;&#48708;&#52628;&#47532;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b31-prep"></td><td class="check-cell"><input type="checkbox" data-id="b31-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="https://i.ytimg.com/vi/FTqxRaGl1_Q/maxresdefault.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Inside Skirt / Anchangsal (&#50504;&#52285;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b32-prep"></td><td class="check-cell"><input type="checkbox" data-id="b32-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b33.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Flap Meat / Chimasal (&#52824;&#47560;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b33-prep"></td><td class="check-cell"><input type="checkbox" data-id="b33-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b34.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Chuck Flap Tail / Salchisal (&#49332;&#52824;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b34-prep"></td><td class="check-cell"><input type="checkbox" data-id="b34-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b35.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Flat Iron / Buchaesal (&#48512;&#52292;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b35-prep"></td><td class="check-cell"><input type="checkbox" data-id="b35-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b36.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Rib Fingers / Neukgansal (&#45713;&#44036;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b36-prep"></td><td class="check-cell"><input type="checkbox" data-id="b36-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon"></td><td>Short Plate / Usamgyeop (&#50864;&#49340;&#44217;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b37-prep"></td><td class="check-cell"><input type="checkbox" data-id="b37-disp"></td></tr>
-<tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon"></td><td>Ribeye Cap / Saewoosal (&#49352;&#50864;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b38-prep"></td><td class="check-cell"><input type="checkbox" data-id="b38-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b37.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Short Plate / Usamgyeop (&#50864;&#49340;&#44217;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b37-prep"></td><td class="check-cell"><input type="checkbox" data-id="b37-disp"></td></tr>
+<tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b38.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Ribeye Cap / Saewoosal (&#49352;&#50864;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b38-prep"></td><td class="check-cell"><input type="checkbox" data-id="b38-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b39.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Ribeye Roll / Deungsim (&#46321;&#49900;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b39-prep"></td><td class="check-cell"><input type="checkbox" data-id="b39-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><img src="images/checklist-v2/b40.jpg" style="width:75px;height:55px;object-fit:cover;border-radius:4px"></td><td class="type-icon"></td><td>Eye of Round / Hongduggae (&#54861;&#46160;&#44648;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b40-prep"></td><td class="check-cell"><input type="checkbox" data-id="b40-disp"></td></tr>
 <tr><td style="text-align:center;padding:4px"><span style="display:inline-flex;align-items:center;justify-content:center;width:75px;height:55px;border:1px dashed #999;border-radius:4px;font-size:11px;line-height:1.3;color:#666;text-align:center;box-sizing:border-box">Falta<br>foto</span></td><td class="type-icon"></td><td>Lifter Meat / Deotsal (&#45927;&#49332;)</td><td>Hands Special</td><td>0.5 cm</td><td class="plu-cell">-</td><td class="check-cell"><input type="checkbox" data-id="b41-prep"></td><td class="check-cell"><input type="checkbox" data-id="b41-disp"></td></tr>
 </tbody>
 </table>
+<p class="photo-credit">Créditos de fotos: Hanger Steak — Michael C. Berch / MCB (Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a>) · Skirt Steak — Arnold Gatilao (<a href="https://www.flickr.com/photos/58819758@N00/1786393525">Flickr</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, cropped)</p>
 
 <div style="text-align:center; margin: 15px 0 30px;">
   <button id="resetChecklist" style="padding:10px 25px; background:#E53935; color:white; border:none; border-radius:8px; font-weight:600; cursor:pointer; font-size:0.95em;">Reset All Checkboxes</button>
@@ -1979,37 +1903,6 @@ document.getElementById('checklistSearch').addEventListener('input', function() 
   });
 });
 
-// Auto-convert video links to thumbnail cards
-(function() {
-  function getYouTubeId(url) {
-    let m = url.match(/(?:youtu\.be\/|youtube\.com\/shorts\/|youtube\.com\/watch\?v=)([^?&/#]+)/);
-    return m ? m[1] : null;
-  }
-  document.querySelectorAll('.cut-card, .cut-card.service').forEach(card => {
-    const links = card.querySelectorAll('a.video-link');
-    if (!links.length) return;
-    const container = document.createElement('div');
-    container.className = 'video-thumbs';
-    links.forEach(link => {
-      const url = link.href;
-      const vid = getYouTubeId(url);
-      if (!vid) return;
-      const label = link.textContent.trim();
-      const a = document.createElement('a');
-      a.href = url;
-      a.target = '_blank';
-      a.className = 'video-thumb';
-      a.innerHTML = '<img src="https://img.youtube.com/vi/' + vid + '/mqdefault.jpg" alt="' + label + '" loading="lazy"><div class="play-overlay"></div><div class="thumb-label">' + label + '</div>';
-      container.appendChild(a);
-      link.style.display = 'none';
-    });
-    if (container.children.length) {
-      const header = card.querySelector('.cut-header');
-      if (header) header.after(container);
-      else card.prepend(container);
-    }
-  });
-})();
 </script>
 
 
@@ -2035,6 +1928,6 @@ document.getElementById('checklistSearch').addEventListener('input', function() 
 })();
 </script>
 
-<script src="photo-zoom.js?v=1"></script>
+<script src="photo-zoom.js?v=2"></script>
 </body>
 </html>
